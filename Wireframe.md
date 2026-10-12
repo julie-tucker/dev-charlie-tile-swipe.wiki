@@ -18,4 +18,5 @@
 - Win/Lose modal
 - Footer
 
+## Image
 <img width="923" height="376" alt="image" src="https://github.com/user-attachments/assets/47357a5e-ee14-482e-997c-cd15eb7dc521" />
